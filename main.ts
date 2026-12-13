@@ -8,6 +8,7 @@ import { join } from "node:path";
 // Two beats, Roast-winner shell (one specific failure + fresh metaphor):
 // setup — the AI coworker does my whole job in 4 seconds (countable absurdity);
 // reversal — it then asks me what I do here (the human becomes the spare part).
+// 75 chars, 62.5% of the 120 cap: inside the winners' 50-65% band.
 const ENTRY =
   "My AI coworker finished my work in 4 seconds, then asked me what I do here.";
 
